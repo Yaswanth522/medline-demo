@@ -218,14 +218,14 @@ export function SiteHeader() {
                 <ul className="mt-3 space-y-1">
                   {learnNav.map((item) => (
                     <li key={item.label}>
-                      <a
-                        href={item.href}
-                        className="flex items-center justify-between gap-2 py-2 text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
+                      <button
+                        type="button"
+                        className="flex w-full cursor-pointer items-center justify-between gap-2 border-0 bg-transparent py-2 text-left text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
                         onClick={() => setOpen(false)}
                       >
                         {item.label}
                         <IconChevron />
-                      </a>
+                      </button>
                     </li>
                   ))}
                 </ul>
@@ -238,14 +238,14 @@ export function SiteHeader() {
                 <ul className="mt-3 max-h-[40vh] space-y-1 overflow-y-auto pr-1">
                   {catalogNav.map((item) => (
                     <li key={item.href}>
-                      <a
-                        href={item.href}
-                        className="flex items-center justify-between gap-2 py-2 text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
+                      <button
+                        type="button"
+                        className="flex w-full cursor-pointer items-center justify-between gap-2 border-0 bg-transparent py-2 text-left text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
                         onClick={() => setOpen(false)}
                       >
                         {item.label}
                         <IconChevron />
-                      </a>
+                      </button>
                     </li>
                   ))}
                 </ul>
@@ -258,14 +258,14 @@ export function SiteHeader() {
                 <ul className="mt-3 space-y-1">
                   {consumerNav.map((item) => (
                     <li key={item.label}>
-                      <a
-                        href={item.href}
-                        className="flex items-center justify-between gap-2 py-2 text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
+                      <button
+                        type="button"
+                        className="flex w-full cursor-pointer items-center justify-between gap-2 border-0 bg-transparent py-2 text-left text-base font-semibold text-[#002d72] hover:text-[#0052cc]"
                         onClick={() => setOpen(false)}
                       >
                         {item.label}
                         <IconChevron />
-                      </a>
+                      </button>
                     </li>
                   ))}
                 </ul>

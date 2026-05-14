@@ -7,7 +7,6 @@ const cards = [
     title: "Durable medical equipment",
     body: "Offering a broad range of DME and mobility aids that last.",
     cta: "Explore DME products",
-    href: "https://www.medline.com/capabilities/durable-medical-equipment/?icamp=hp_fp:mktg:032426",
   },
   {
     image: "/ref/Lab_Supplies_image-copy.webp",
@@ -15,7 +14,6 @@ const cards = [
     title: "Lab supplies",
     body: "Get the laboratory supplies you need, delivered when you need them.",
     cta: "Explore lab supplies",
-    href: "https://www.medline.com/lab/supplies/?icamp=hp_fp:mktg:032426",
   },
   {
     image: "/ref/Sterile_processing_supplies_image-copy.webp",
@@ -23,7 +21,6 @@ const cards = [
     title: "Sterile processing supplies",
     body: "Set up your SPD for success at every step with the right products.",
     cta: "Explore sterile processing supplies",
-    href: "https://www.medline.com/perioperative/sterile-processing-products/?icamp=hp_fp:mktg:032426",
   },
 ] as const;
 
@@ -60,12 +57,12 @@ export function FeaturedProducts() {
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-neutral-800">{c.body}</p>
               <p className="mt-3">
-                <a
-                  href={c.href}
-                  className="text-sm font-bold text-[#0052cc] underline-offset-2 hover:underline"
+                <button
+                  type="button"
+                  className="cursor-pointer border-0 bg-transparent p-0 text-left font-inherit text-sm font-bold text-[#0052cc] underline-offset-2 hover:underline"
                 >
                   {c.cta}
-                </a>
+                </button>
               </p>
             </article>
           ))}

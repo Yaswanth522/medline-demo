@@ -151,7 +151,7 @@ export function SignInModal({ open, onClose, onSignedIn }: SignInModalProps) {
                 </p>
                 <form
                   method="post"
-                  action="https://www.medline.com/service/login.jsp"
+                  action="#"
                   className="jsx-805023848"
                   onSubmit={(e) => {
                     e.preventDefault();
@@ -196,14 +196,12 @@ export function SignInModal({ open, onClose, onSignedIn }: SignInModalProps) {
                       />
                       <span className="jsx-1166832880 error-text" />
                       <div className="jsx-1166832880 sub-text">
-                        <a
-                          href="https://www.medline.com/account/forgot-password.jsp"
-                          className="jsx-805023848 uiline-link uiline-link-regular helper-text"
-                          target="_blank"
-                          rel="noopener noreferrer"
+                        <button
+                          type="button"
+                          className="jsx-805023848 uiline-link uiline-link-regular helper-text cursor-pointer border-0 bg-transparent p-0 text-left font-inherit"
                         >
                           Forgot Username or Password?
-                        </a>
+                        </button>
                       </div>
                     </div>
                   </div>
@@ -221,42 +219,35 @@ export function SignInModal({ open, onClose, onSignedIn }: SignInModalProps) {
                     <div className="jsx-2125957332 register-text">
                       Register for a Username or Online Business Account.
                     </div>
-                    <a
-                      href="https://www.medline.com/account/signup/signup.jsp"
+                    <button
+                      type="button"
                       className="jsx-2125957332 uiline-btn uiline-btn-secondary button-outline"
-                      target="_blank"
-                      rel="noopener noreferrer"
                     >
                       Register
-                    </a>
+                    </button>
                   </div>
                   <div className="jsx-2125957332 register-block-mobile">
                     New to Medline?
                     <br className="jsx-2125957332" />
                     <br className="jsx-2125957332" />
-                    <a
-                      className="jsx-u1240992385 uiline-link uiline-link-regular-sm"
-                      href="https://www.medline.com/account/signup/signup.jsp"
-                      target="_blank"
-                      rel="noopener noreferrer"
+                    <button
+                      type="button"
+                      className="jsx-u1240992385 uiline-link uiline-link-regular-sm cursor-pointer border-0 bg-transparent p-0 font-inherit"
                     >
                       Register for an account
-                    </a>{" "}
+                    </button>{" "}
                     on the full site.
                   </div>
                 </div>
 
                 <div className="jsx-551264520 for-yourself-block">
                   <div className="jsx-551264520 block-header">For Yourself</div>
-                  <a
-                    className="jsx-u1240992385 uiline-link uiline-link-regular-sm for-yourself-link"
-                    href="https://athome.medline.com/?utm_source=medline-login-modal&utm_medium=referral&utm_campaign=MCOMVISIT"
-                    target="_blank"
-                    rel="noopener noreferrer"
+                  <button
+                    type="button"
+                    className="jsx-u1240992385 uiline-link uiline-link-regular-sm for-yourself-link inline-flex cursor-pointer items-center gap-1 border-0 bg-transparent p-0 text-left font-inherit"
                   >
-                    Shop Medline AtHome{" "}
-                    <ForYourselfArrowIcon />
-                  </a>
+                    Shop Medline AtHome <ForYourselfArrowIcon />
+                  </button>
                 </div>
               </div>
             </div>

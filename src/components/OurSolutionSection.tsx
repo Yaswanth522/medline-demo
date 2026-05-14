@@ -4,19 +4,16 @@ const pillars = [
   {
     icon: "/ref/wordl_class_products_icon_image.svg",
     title: "World-class products",
-    href: "https://www.medline.com/about-us/product-portfolio/",
     label: "Learn more",
   },
   {
     icon: "/ref/SYM_Trucks.svg",
     title: "Supply chain resilience",
-    href: "https://www.medline.com/supply-chain/",
     label: "Discover the difference",
   },
   {
     icon: "/ref/SYM_Clinical.svg",
     title: "Clinical solutions",
-    href: "https://www.medline.com/about-us/clinical-solutions/",
     label: "Get more information",
   },
 ] as const;
@@ -46,12 +43,12 @@ export function OurSolutionSection() {
               </div>
               <h3 className="text-xl font-bold text-[#091e42] md:text-[1.75rem]">{p.title}</h3>
               <p className="mt-3">
-                <a
-                  href={p.href}
-                  className="text-base font-bold text-[#0052cc] hover:underline"
+                <button
+                  type="button"
+                  className="cursor-pointer border-0 bg-transparent p-0 text-left font-inherit text-base font-bold text-[#0052cc] hover:underline"
                 >
                   {p.label} <span aria-hidden>→</span>
-                </a>
+                </button>
               </p>
             </div>
           ))}

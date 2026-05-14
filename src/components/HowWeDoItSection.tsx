@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 
 export function HowWeDoItSection() {
   return (
@@ -20,12 +19,10 @@ export function HowWeDoItSection() {
           </p>
         </div>
         <div className="how-we-video-bg relative flex min-h-[280px] w-full items-center justify-center bg-contain bg-center bg-no-repeat md:min-h-[420px] md:w-1/2">
-          <Link
-            href="https://www.youtube.com/watch?v=mqluu806Hw4&autoplay=1"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="relative flex items-center justify-center p-[24%] outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0052cc]"
-            aria-label="Play video on YouTube"
+          <button
+            type="button"
+            className="relative flex cursor-pointer items-center justify-center border-0 bg-transparent p-[24%] outline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-[#0052cc]"
+            aria-label="Play video (demo — no external link)"
           >
             <Image
               src="/ref/homepage_play_btn.webp"
@@ -34,7 +31,7 @@ export function HowWeDoItSection() {
               height={120}
               className="drop-shadow-lg"
             />
-          </Link>
+          </button>
         </div>
       </div>
     </section>

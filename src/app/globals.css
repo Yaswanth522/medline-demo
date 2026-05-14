@@ -16,17 +16,18 @@ body {
 }
 
 .how-we-video-bg {
-  background-image: url("https://www.medline.com/wp-content/uploads/2026/03/mobile_one_partner_video_image.webp");
+  background-color: #e2e8f0;
+  background-image: linear-gradient(145deg, #f8fafc 0%, #cbd5e1 55%, #94a3b8 100%);
 }
 
 @media (min-width: 768px) {
   .how-we-video-bg {
-    background-image: url("https://www.medline.com/wp-content/uploads/2026/03/Updated_IPad_image_one_partner_video.webp");
+    background-image: linear-gradient(135deg, #f1f5f9 0%, #cbd5e1 50%, #64748b 100%);
   }
 }
 
 @media (min-width: 1024px) {
   .how-we-video-bg {
-    background-image: url("https://www.medline.com/wp-content/uploads/2026/03/one_partner_thats_medline_image_transparent.webp");
+    background-image: linear-gradient(120deg, #f8fafc 0%, #e2e8f0 40%, #94a3b8 100%);
   }
 }

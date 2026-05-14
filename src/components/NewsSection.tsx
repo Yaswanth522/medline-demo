@@ -17,27 +17,23 @@ export function NewsSection() {
                 {n.date}
               </time>
               <h3 className="mt-2 text-xl font-semibold leading-snug text-[#091e42]">
-                <a
-                  href={n.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:text-[#0052cc] hover:underline"
+                <button
+                  type="button"
+                  className="w-full cursor-pointer border-0 bg-transparent p-0 text-left font-inherit text-xl font-semibold leading-snug text-[#091e42] hover:text-[#0052cc] hover:underline"
                 >
                   {n.title}
-                </a>
+                </button>
               </h3>
             </li>
           ))}
         </ul>
         <div className="mt-8 flex justify-center md:justify-end">
-          <a
-            href="https://newsroom.medline.com/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 rounded-full border border-[#0052cc] bg-[#0052cc] px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-transparent hover:text-[#0057cc]"
+          <button
+            type="button"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-full border border-[#0052cc] bg-[#0052cc] px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-transparent hover:text-[#0057cc]"
           >
             See more press releases <span aria-hidden>→</span>
-          </a>
+          </button>
         </div>
       </div>
     </section>
