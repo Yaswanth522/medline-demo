@@ -1,26 +1,32 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../styles/medline-flyout-login.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-open-sans), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --mdln-navy: #002d72;
+  --mdln-blue: #0052cc;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  /* Background comes from `layout.tsx` (boxed Medline gutter). Do not force bg-white here — it can override Tailwind utilities. */
+  @apply antialiased text-neutral-900;
+}
+
+.how-we-video-bg {
+  background-image: url("https://www.medline.com/wp-content/uploads/2026/03/mobile_one_partner_video_image.webp");
+}
+
+@media (min-width: 768px) {
+  .how-we-video-bg {
+    background-image: url("https://www.medline.com/wp-content/uploads/2026/03/Updated_IPad_image_one_partner_video.webp");
+  }
+}
+
+@media (min-width: 1024px) {
+  .how-we-video-bg {
+    background-image: url("https://www.medline.com/wp-content/uploads/2026/03/one_partner_thats_medline_image_transparent.webp");
+  }
 }

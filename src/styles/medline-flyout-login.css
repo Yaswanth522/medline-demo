@@ -1,0 +1,300 @@
+/**
+ * Visual parity with Medline MFE flyout login (class names from saved Medline HTML).
+ * Scoped under .mfe-flyout-login-root to avoid leaking into the rest of the app.
+ */
+
+/* ---- Sign-in overlay / motion (Medline-style smooth open from the right) ---- */
+.sign-in-flyout-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+  background: rgba(9, 30, 66, 0.42);
+  opacity: 0;
+  transition: opacity 0.32s cubic-bezier(0.4, 0, 0.2, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.sign-in-flyout-backdrop.is-open {
+  opacity: 1;
+}
+
+.sign-in-flyout-panel {
+  transform: translate3d(100%, 0, 0);
+  transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+  border-left: 1px solid #dfe1e6;
+  box-shadow:
+    -16px 0 40px rgba(0, 45, 114, 0.08),
+    -4px 0 12px rgba(0, 0, 0, 0.06);
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sign-in-flyout-panel.is-open {
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sign-in-flyout-backdrop,
+  .sign-in-flyout-panel {
+    transition-duration: 0.01ms;
+  }
+
+  .sign-in-flyout-panel:not(.is-open) {
+    transform: none;
+    visibility: hidden;
+  }
+
+  .sign-in-flyout-panel.is-open {
+    transform: none;
+    visibility: visible;
+  }
+}
+
+.mfe-flyout-login-root {
+  font-family: var(--font-open-sans), "Open Sans", Arial, Helvetica, sans-serif;
+  color: #002d72;
+}
+
+.mfe-flyout-login-root .flyout-container {
+  height: 100%;
+}
+
+.mfe-flyout-login-root .mfe-flyout-menu {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.mfe-flyout-login-root .jsx-3035228489.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  padding: 0 1.5rem 1.5rem;
+  box-sizing: border-box;
+}
+
+.mfe-flyout-login-root .jsx-3035228489.close-button {
+  align-self: flex-end;
+  margin: 1rem 0 0.5rem;
+  padding: 0.25rem;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  line-height: 0;
+  border-radius: 9999px;
+  transition: background-color 0.15s ease;
+}
+
+.mfe-flyout-login-root .jsx-3035228489.close-button:hover {
+  background-color: rgba(0, 82, 204, 0.08);
+}
+
+.mfe-flyout-login-root .jsx-3035228489.close-button:focus-visible {
+  outline: 2px solid #0052cc;
+  outline-offset: 2px;
+}
+
+.mfe-flyout-login-root .jsx-3035228489.flyout-wrapper {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+/* Login form (jsx-805023848) */
+.mfe-flyout-login-root form.jsx-805023848 {
+  display: block;
+}
+
+.mfe-flyout-login-root .jsx-805023848.block-header {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.75rem;
+  color: #002d72;
+  margin: 0 0 0.25rem;
+}
+
+.mfe-flyout-login-root .jsx-805023848.block-subheader {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5rem;
+  color: #002d72;
+  margin: 0 0 1rem;
+}
+
+.mfe-flyout-login-root .jsx-805023848.form-section {
+  margin-bottom: 1.25rem;
+}
+
+.mfe-flyout-login-root .uiline-form-group {
+  margin-bottom: 1rem;
+}
+
+.mfe-flyout-login-root .uiline-form-group .label {
+  display: block;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+  color: #002d72;
+  margin-bottom: 0.35rem;
+}
+
+.mfe-flyout-login-root .form-input-control {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: #002d72;
+  border: 1px solid #c1c7d0;
+  border-radius: 2px;
+  background: #fff;
+}
+
+.mfe-flyout-login-root .form-input-control:focus {
+  outline: 2px solid #0052cc;
+  outline-offset: 1px;
+  border-color: #0052cc;
+}
+
+.mfe-flyout-login-root .uiline-form-group .sub-text {
+  margin-top: 0.5rem;
+}
+
+.mfe-flyout-login-root .helper-text.uiline-link {
+  font-size: 0.875rem;
+  color: #0052cc;
+  text-decoration: none;
+}
+
+.mfe-flyout-login-root .helper-text.uiline-link:hover {
+  text-decoration: underline;
+}
+
+.mfe-flyout-login-root .login-button.uiline-btn-primary {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+  color: #fff;
+  background: #0052cc;
+  border: 1px solid #0052cc;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.mfe-flyout-login-root .login-button.uiline-btn-primary:hover {
+  background: #0046b0;
+  border-color: #0046b0;
+}
+
+/* Register */
+.mfe-flyout-login-root .register-block {
+  border-top: 1px solid #dfe1e6;
+  padding-top: 1.25rem;
+  margin-top: 0.5rem;
+}
+
+.mfe-flyout-login-root .register-block .block-header {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #002d72;
+  margin: 0 0 0.5rem;
+}
+
+.mfe-flyout-login-root .register-text {
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: #344563;
+  margin-bottom: 1rem;
+}
+
+.mfe-flyout-login-root .button-outline.uiline-btn-secondary {
+  display: inline-block;
+  text-align: center;
+  padding: 0.65rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0052cc;
+  background: #fff;
+  border: 1px solid #0052cc;
+  border-radius: 2px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.mfe-flyout-login-root .button-outline.uiline-btn-secondary:hover {
+  background: #f4f5f7;
+}
+
+.mfe-flyout-login-root .register-block-mobile {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: #344563;
+}
+
+/* Match Medline MFE: desktop register block vs mobile copy (Bootstrap sm ~576px) */
+.mfe-flyout-login-root .register-block-desktop {
+  display: none;
+}
+
+@media (min-width: 576px) {
+  .mfe-flyout-login-root .register-block-desktop {
+    display: block;
+  }
+
+  .mfe-flyout-login-root .register-block-mobile {
+    display: none;
+  }
+}
+
+.mfe-flyout-login-root .uiline-link-regular-sm {
+  color: #0052cc;
+  text-decoration: none;
+}
+
+.mfe-flyout-login-root .uiline-link-regular-sm:hover {
+  text-decoration: underline;
+}
+
+/* For Yourself */
+.mfe-flyout-login-root .for-yourself-block {
+  border-top: 1px solid #dfe1e6;
+  padding-top: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.mfe-flyout-login-root .for-yourself-block .block-header {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #002d72;
+  margin: 0 0 0.75rem;
+}
+
+.mfe-flyout-login-root .for-yourself-link {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #0052cc;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.mfe-flyout-login-root .for-yourself-link:hover {
+  text-decoration: underline;
+}
+
+.mfe-flyout-login-root .d-none {
+  display: none;
+}
+
+.mfe-flyout-login-root .error-text:empty {
+  display: none;
+}
